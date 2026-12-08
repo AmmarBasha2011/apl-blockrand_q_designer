@@ -1,0 +1,20 @@
+{
+  "name": "blockrand_q_designer",
+  "package": "blockrand_q_designer",
+  "version": "1.0.0",
+  "title": "مكتبة blockrand_q_designer — مكتبة blockrand_q_designer للغة APL للغة APL",
+  "description": "مكتبة blockrand_q_designer للغة APL. كلمات عربية للغة APL تلف حزمة blockrand_q_designer.",
+  "entry": "blockrand_q_designer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blockrand_q_designer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blockrand_q_designer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blockrand_q_designer"
+}
