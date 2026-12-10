@@ -3,7 +3,7 @@
  "package": "blockrand_q_designer",
  "version": "1.0.0",
  "title": "مكتبة blockrand_q_designer للغة APL",
- "description": "مكتبة blockrand_q_designer للغة APL. كلمات عربية للغة APL تلف حزمة blockrand_q_designer.",
+ "description": "تصميم قوائم تشغيل LC-MS العشوائية الكتلية بأسماء عربية: عرض الكتل وحفظها في CSV.",
  "entry": "blockrand_q_designer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
