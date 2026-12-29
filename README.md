@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة blockrand_q_designer للغة APL
 
 مكتبة blockrand_q_designer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `blockrand_q_designer`.
